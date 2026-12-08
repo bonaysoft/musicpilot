@@ -1,6 +1,8 @@
 # musicpilot
 一个音乐助手，自动将您歌单中的音乐下载到NAS中
 
+> 已落地，在一个新项目里实现了，欢迎试用 https://github.com/bonaysoft/airtrove
+
 ## 初衷
 
 在互联网出现之前，我们听歌只需要付费一次，不需要买会员一直付费。
